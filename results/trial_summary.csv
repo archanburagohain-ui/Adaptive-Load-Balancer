@@ -1,0 +1,11 @@
+Algorithm,Trial,Average_Response_Time_ms,Successful_Requests,Failed_Requests
+Adaptive,1,259.6,9,0
+Adaptive,2,359.48,9,0
+Adaptive,3,366.41,9,0
+Adaptive,4,339.58,9,0
+Adaptive,5,278.22,9,0
+Round Robin,1,804.65,9,0
+Round Robin,2,585.73,9,0
+Round Robin,3,583.13,9,0
+Round Robin,4,657.25,9,0
+Round Robin,5,629.57,9,0

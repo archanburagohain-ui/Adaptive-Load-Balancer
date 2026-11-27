@@ -1,0 +1,139 @@
+Timestamp,Algorithm,Request_ID,Server,Response_Time_ms,Status
+2026-11-27 11:09:54,Round Robin,1,5001,107.36,Success
+2026-11-27 11:09:56,Round Robin,2,5002,1426.81,Success
+2026-11-27 11:09:58,Round Robin,3,5003,1170.17,Success
+2026-11-27 11:09:58,Round Robin,4,5001,106.21,Success
+2026-11-27 11:10:00,Round Robin,5,5002,866.62,Success
+2026-11-27 11:10:02,Round Robin,6,5003,1328.13,Success
+2026-11-27 11:10:02,Round Robin,7,5001,142.05,Success
+2026-11-27 11:10:04,Round Robin,8,5002,663.73,Success
+2026-11-27 11:10:06,Round Robin,9,5003,1430.79,Success
+2026-11-27 11:22:49,Adaptive,1,5001,102.74,Success
+2026-11-27 11:22:50,Adaptive,2,5002,547.62,Success
+2026-11-27 11:22:52,Adaptive,3,5003,1003.77,Success
+2026-11-27 11:22:53,Adaptive,4,5001,114.82,Success
+2026-11-27 11:22:53,Adaptive,5,5001,102.12,Success
+2026-11-27 11:22:54,Adaptive,6,5001,104.81,Success
+2026-11-27 11:22:54,Adaptive,7,5001,107.52,Success
+2026-11-27 11:22:55,Adaptive,8,5001,104.92,Success
+2026-11-27 11:22:56,Adaptive,9,5001,148.05,Success
+2026-11-27 11:35:32,Round Robin,1,5001,107.88,Success
+2026-11-27 11:35:33,Round Robin,2,5002,523.79,Success
+2026-11-27 11:35:35,Round Robin,3,5003,1066.43,Success
+2026-11-27 11:35:36,Round Robin,4,5001,339.58,Success
+2026-11-27 11:35:37,Round Robin,5,5002,511.16,Success
+2026-11-27 11:35:38,Round Robin,6,5003,1004.82,Success
+2026-11-27 11:35:39,Round Robin,7,5001,127.08,Success
+2026-11-27 11:35:40,Round Robin,8,5002,534.64,Success
+2026-11-27 11:35:41,Round Robin,9,5003,1056.22,Success
+2026-11-27 11:40:17,Adaptive,1,5001,133.68,Success
+2026-11-27 11:40:19,Adaptive,2,5002,555.17,Success
+2026-11-27 11:40:21,Adaptive,3,5003,1136.95,Success
+2026-11-27 11:40:22,Adaptive,4,5001,349.16,Success
+2026-11-27 11:40:23,Adaptive,5,5001,473.0,Success
+2026-11-27 11:40:26,Adaptive,6,5001,258.05,Success
+2026-11-27 11:40:27,Adaptive,7,5001,107.66,Success
+2026-11-27 11:40:28,Adaptive,8,5001,111.42,Success
+2026-11-27 11:40:29,Adaptive,9,5001,110.22,Success
+2026-11-27 11:47:03,Round Robin,1,5001,109.14,Success
+2026-11-27 11:47:04,Round Robin,2,5002,536.25,Success
+2026-11-27 11:47:06,Round Robin,3,5003,1036.4,Success
+2026-11-27 11:47:06,Round Robin,4,5001,121.37,Success
+2026-11-27 11:47:07,Round Robin,5,5002,551.65,Success
+2026-11-27 11:47:09,Round Robin,6,5003,1267.1,Success
+2026-11-27 11:47:10,Round Robin,7,5001,104.09,Success
+2026-11-27 11:47:12,Round Robin,8,5002,514.81,Success
+2026-11-27 11:47:14,Round Robin,9,5003,1007.33,Success
+2026-11-27 11:51:06,Adaptive,1,5001,131.41,Success
+2026-11-27 11:51:07,Adaptive,2,5002,684.12,Success
+2026-11-27 11:51:09,Adaptive,3,5003,1019.48,Success
+2026-11-27 11:51:10,Adaptive,4,5001,280.39,Success
+2026-11-27 11:51:11,Adaptive,5,5001,108.26,Success
+2026-11-27 11:51:12,Adaptive,6,5001,310.31,Success
+2026-11-27 11:51:12,Adaptive,7,5001,220.92,Success
+2026-11-27 11:51:13,Adaptive,8,5001,307.67,Success
+2026-11-27 11:51:14,Adaptive,9,5001,235.17,Success
+2026-11-27 11:55:33,Round Robin,1,5001,106.71,Success
+2026-11-27 11:55:34,Round Robin,2,5002,536.1,Success
+2026-11-27 11:55:36,Round Robin,3,5003,1186.11,Success
+2026-11-27 11:55:38,Round Robin,4,5001,260.0,Success
+2026-11-27 11:55:40,Round Robin,5,5002,595.48,Success
+2026-11-27 11:55:41,Round Robin,6,5003,1156.0,Success
+2026-11-27 11:55:43,Round Robin,7,5001,213.56,Success
+2026-11-27 11:55:45,Round Robin,8,5002,612.05,Success
+2026-11-27 11:55:48,Round Robin,9,5003,1249.23,Success
+2026-11-27 11:59:38,Adaptive,1,5001,106.01,Success
+2026-11-27 11:59:39,Adaptive,2,5002,542.06,Success
+2026-11-27 11:59:41,Adaptive,3,5003,1326.73,Success
+2026-11-27 11:59:42,Adaptive,4,5001,279.78,Success
+2026-11-27 11:59:43,Adaptive,5,5001,103.31,Success
+2026-11-27 11:59:43,Adaptive,6,5001,105.08,Success
+2026-11-27 11:59:44,Adaptive,7,5001,215.83,Success
+2026-11-27 11:59:45,Adaptive,8,5001,180.15,Success
+2026-11-27 11:59:46,Adaptive,9,5001,197.3,Success
+2026-11-27 12:05:33,Round Robin,1,5001,102.02,Success
+2026-11-27 12:05:35,Round Robin,2,5002,539.3,Success
+2026-11-27 12:05:37,Round Robin,3,5003,1512.12,Success
+2026-11-27 12:05:38,Round Robin,4,5001,249.55,Success
+2026-11-27 12:05:39,Round Robin,5,5002,646.88,Success
+2026-11-27 12:05:41,Round Robin,6,5003,1006.25,Success
+2026-11-27 12:05:41,Round Robin,7,5001,103.52,Success
+2026-11-27 12:05:42,Round Robin,8,5002,503.67,Success
+2026-11-27 12:05:44,Round Robin,9,5003,1002.83,Success
+2026-11-27 12:10:04,Adaptive,1,5001,114.61,Success
+2026-11-27 12:10:05,Adaptive,2,5002,524.84,Success
+2026-11-27 12:10:06,Adaptive,3,5003,1019.03,Success
+2026-11-27 12:10:07,Adaptive,4,5001,260.26,Success
+2026-11-27 12:10:08,Adaptive,5,5001,109.06,Success
+2026-11-27 12:10:09,Adaptive,6,5001,116.1,Success
+2026-11-27 12:10:09,Adaptive,7,5001,111.96,Success
+2026-11-27 12:10:10,Adaptive,8,5001,128.49,Success
+2026-11-27 12:10:10,Adaptive,9,5001,119.63,Success
+2026-11-27 14:29:30,Failover Baseline,1,5001,104.73,Success
+2026-11-27 14:29:31,Failover Baseline,2,5002,505.19,Success
+2026-11-27 14:29:32,Failover Baseline,3,5003,1002.2,Success
+2026-11-27 14:33:16,Failover Test,1,5002,506.02,Success
+2026-11-27 14:33:17,Failover Test,2,5002,508.92,Success
+2026-11-27 14:33:18,Failover Test,3,5002,501.9,Success
+2026-11-27 14:33:19,Failover Test,4,5002,505.65,Success
+2026-11-27 14:33:20,Failover Test,5,5002,505.4,Success
+2026-11-27 14:33:21,Failover Test,6,5002,507.18,Success
+2026-11-27 14:38:54,Failover Recovery Test,1,5001,107.38,Success
+2026-11-27 14:38:55,Failover Recovery Test,2,5001,106.58,Success
+2026-11-27 14:38:55,Failover Recovery Test,3,5001,103.28,Success
+2026-11-27 18:08:15,Round Robin,1,5001,101.36,Success
+2026-11-27 18:08:16,Round Robin,2,5002,502.29,Success
+2026-11-27 18:08:18,Round Robin,3,5003,1002.65,Success
+2026-11-27 18:08:18,Round Robin,4,5001,102.24,Success
+2026-11-27 18:08:19,Round Robin,5,5002,506.12,Success
+2026-11-27 18:08:21,Round Robin,6,5003,1012.26,Success
+2026-11-27 18:08:21,Round Robin,7,5001,101.87,Success
+2026-11-27 18:08:22,Round Robin,8,5002,506.16,Success
+2026-11-27 18:08:24,Round Robin,9,5003,1006.38,Success
+2026-11-27 18:08:32,Adaptive,1,5001,101.39,Success
+2026-11-27 18:08:33,Adaptive,2,5002,501.58,Success
+2026-11-27 18:08:35,Adaptive,3,5003,1001.38,Success
+2026-11-27 18:08:35,Adaptive,4,5001,103.59,Success
+2026-11-27 18:08:36,Adaptive,5,5002,501.26,Success
+2026-11-27 18:08:38,Adaptive,6,5003,1000.83,Success
+2026-11-27 18:08:38,Adaptive,7,5001,101.01,Success
+2026-11-27 18:08:39,Adaptive,8,5002,501.59,Success
+2026-11-27 18:08:41,Adaptive,9,5003,1001.97,Success
+2026-11-27 18:20:26,Round Robin,1,5001,102.45,Success
+2026-11-27 18:20:27,Round Robin,2,5002,506.43,Success
+2026-11-27 18:20:28,Round Robin,3,5003,1025.76,Success
+2026-11-27 18:20:29,Round Robin,4,5001,102.67,Success
+2026-11-27 18:20:30,Round Robin,5,5002,503.9,Success
+2026-11-27 18:20:31,Round Robin,6,5003,1003.25,Success
+2026-11-27 18:20:32,Round Robin,7,5001,102.54,Success
+2026-11-27 18:20:33,Round Robin,8,5002,506.6,Success
+2026-11-27 18:20:35,Round Robin,9,5003,1029.93,Success
+2026-11-27 18:25:07,Adaptive,1,5001,105.74,Success
+2026-11-27 18:25:08,Adaptive,2,5002,502.41,Success
+2026-11-27 18:25:10,Adaptive,3,5003,1007.03,Success
+2026-11-27 18:25:10,Adaptive,4,5001,101.63,Success
+2026-11-27 18:25:11,Adaptive,5,5001,101.54,Success
+2026-11-27 18:25:11,Adaptive,6,5001,102.93,Success
+2026-11-27 18:25:12,Adaptive,7,5001,101.56,Success
+2026-11-27 18:25:13,Adaptive,8,5001,102.5,Success
+2026-11-27 18:25:13,Adaptive,9,5001,103.16,Success

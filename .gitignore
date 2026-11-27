@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Project backups
+results_backup/
+README_backup.md
+
+# Temporary files
+*.log
+.DS_Store
+load_balancer/*_backup.py

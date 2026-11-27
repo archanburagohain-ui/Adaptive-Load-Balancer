@@ -1,0 +1,10 @@
+Timestamp,Algorithm,Request_ID,Server,Response_Time_ms,Status
+2026-11-26 23:12:21,Round Robin,1,5001,100.0,Success
+2026-11-26 23:12:33,Round Robin,2,5002,500.0,Success
+2026-11-26 23:12:54,Round Robin,3,5003,1000.0,Success
+2026-11-26 23:13:21,Round Robin,4,5001,100.0,Success
+2026-11-26 23:13:36,Round Robin,5,5002,500.0,Success
+2026-11-26 23:13:51,Round Robin,6,5003,1000.0,Success
+2026-11-26 23:14:14,Round Robin,7,5001,100.0,Success
+2026-11-26 23:14:28,Round Robin,8,5002,500.0,Success
+2026-11-26 23:14:47,Round Robin,9,5003,1000.0,Success

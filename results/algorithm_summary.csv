@@ -1,0 +1,3 @@
+Algorithm,Total_Requests,Successful_Requests,Failed_Requests,Average_Response_Time_ms,Standard_Deviation_ms
+Adaptive,45,45,0,320.66,316.02
+Round Robin,45,45,0,652.07,445.45

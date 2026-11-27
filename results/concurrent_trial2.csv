@@ -1,0 +1,16 @@
+Timestamp,Client_ID,Request_ID,Response,Response_Time_ms,Status
+2026-11-27 17:30:33,2,1,Response from Server 5001 (Delay: 0.1 seconds),110.47,Success
+2026-11-27 17:30:33,4,1,Response from Server 5001 (Delay: 0.1 seconds),208.09,Success
+2026-11-27 17:30:33,1,1,Response from Server 5001 (Delay: 0.1 seconds),315.21,Success
+2026-11-27 17:30:33,3,1,Response from Server 5001 (Delay: 0.1 seconds),410.01,Success
+2026-11-27 17:30:33,5,1,Response from Server 5002 (Delay: 0.5 seconds),508.12,Success
+2026-11-27 17:30:33,2,2,Response from Server 5001 (Delay: 0.1 seconds),404.74,Success
+2026-11-27 17:30:33,4,2,Response from Server 5001 (Delay: 0.1 seconds),402.63,Success
+2026-11-27 17:30:33,1,2,Response from Server 5001 (Delay: 0.1 seconds),404.86,Success
+2026-11-27 17:30:34,3,2,Response from Server 5001 (Delay: 0.1 seconds),405.11,Success
+2026-11-27 17:30:34,4,3,Response from Server 5001 (Delay: 0.1 seconds),303.18,Success
+2026-11-27 17:30:34,5,2,Response from Server 5002 (Delay: 0.5 seconds),503.76,Success
+2026-11-27 17:30:34,1,3,Response from Server 5001 (Delay: 0.1 seconds),300.36,Success
+2026-11-27 17:30:34,3,3,Response from Server 5001 (Delay: 0.1 seconds),300.98,Success
+2026-11-27 17:30:34,5,3,Response from Server 5001 (Delay: 0.1 seconds),204.12,Success
+2026-11-27 17:30:34,2,3,Response from Server 5002 (Delay: 0.5 seconds),1001.93,Success
