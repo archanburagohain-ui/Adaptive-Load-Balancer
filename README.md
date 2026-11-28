@@ -21,6 +21,9 @@ handling.
 The project is implemented using Python TCP sockets and
 Mininet for network simulation.
 
+**GitHub Repository:**  
+https://github.com/archanburagohain-ui/Adaptive-Load-Balancer
+
 ## 2. Objectives
 
 - Implement and compare Round Robin and Adaptive load balancing.
@@ -199,8 +202,9 @@ per client.
 | Concurrent Trial 1 | 15 | 15 | 0 | 2.12 s |
 | Concurrent Trial 2 | 15 | 15 | 0 | 1.52 s |
 | Network Delay Trial | 15 | 15 | 0 | 3.17 s |
+| Concurrent Trial 4 | 15 | 15 | 0 | 2.13 s |
 
-All three experiments achieved a 100% request success rate.
+All four experiments achieved a 100% request success rate.
 
 ### 7.4 Artificial Network Delay
 
@@ -215,13 +219,21 @@ this experiment.
 
 ### 7.5 Result Graphs
 
-The following graphs are generated from the experimental data:
+The following graphs are generated from the experimental data.
 
-- Average Response Time Comparison
-- Trial-wise Average Response Time
-- Server Request Distribution
+#### Average Response Time Comparison
 
-They are available in the results directory.
+![Average Response Time Comparison](results/average_response_time_comparison.png)
+
+#### Trial-wise Average Response Time
+
+![Trial-wise Average Response Time](results/trial_average_response_time.png)
+
+#### Server Request Distribution
+
+![Server Request Distribution](results/server_request_distribution.png)
+
+These graphs are stored in the `results` directory.
 
 **Note:** The response-time comparison is based on five
 sequential trials per algorithm. Concurrent experiment
