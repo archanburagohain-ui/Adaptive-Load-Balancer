@@ -253,10 +253,10 @@ be directly compared with the sequential averages.
 
 ### 8.2 Clone the Repository
 
-Replace the URL below with your actual GitHub repository URL.
+Clone the project using the following command:
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/archanburagohain-ui/Adaptive-Load-Balancer.git
 cd Adaptive-Load-Balancer
 ```
 
